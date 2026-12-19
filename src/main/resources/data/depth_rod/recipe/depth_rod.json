@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "T",
+    "S",
+    "S"
+  ],
+  "key": {
+    "T": { "item": "minecraft:string" },
+    "S": { "item": "minecraft:stick" }
+  },
+  "result": {
+    "id": "depth_rod:depth_rod",
+    "count": 1
+  }
+}

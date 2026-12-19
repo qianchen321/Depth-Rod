@@ -1,0 +1,7 @@
+{
+  "item.depth_rod.depth_rod": "测深杆",
+  "message.depth_rod.depth": "水深：%s 格",
+  "message.depth_rod.rod_mode": "探测杆模式: %s",
+  "message.depth_rod.selecting_bottom": "选择底部",
+  "message.depth_rod.selecting_surface": "选择水面"
+}

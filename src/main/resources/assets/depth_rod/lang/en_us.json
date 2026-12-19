@@ -1,0 +1,7 @@
+{
+  "item.depth_rod.depth_rod": "Depth Rod",
+  "message.depth_rod.depth": "Water depth: %s blocks",
+  "message.depth_rod.rod_mode": "rod mode: %s",
+  "message.depth_rod.selecting_bottom": "selecting bottom",
+  "message.depth_rod.selecting_surface": "selecting surface"
+}

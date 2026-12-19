@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "dev.depthrod.mixin.client",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["MouseMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
